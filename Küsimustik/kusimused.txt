@@ -1,0 +1,3 @@
+Mis on Python?
+Mis on muutuja?
+Mis on tsükkel?
