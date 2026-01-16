@@ -166,3 +166,4 @@ def alusta_kusimustikku():
         print(f"\n❌ Koondraporti saatmine õpetajale ebaõnnestus.")
 
     print("🏁 Kõik toimingud lõpetatud!")
+    #
